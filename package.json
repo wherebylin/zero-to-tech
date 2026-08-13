@@ -1,24 +1,16 @@
 {
-  "name": "zero-to-tech-4-4",
-  "version": "0.0.0",
+  "name": "zero-to-tech-4-5",
+  "version": "0.1.0",
   "private": true,
-  "description": "4.4 的终点成品。相比 4.3，做了三处改动：数据抽进 `src/data/site.js`、输入框接上 state、路由改用 URL。",
-  "license": "ISC",
-  "author": "",
-  "type": "module",
-  "main": "vite.config.js",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
     "animejs": "^4.4.1",
+    "next": "^15.0.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^6.0.1",
-    "vite": "^8.2.1"
   }
 }
